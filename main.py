@@ -1,5 +1,9 @@
 import os
 
+# Coordinator pass 2026-12-20: night-self versus morning-self is
+# the relatable split, gym clothes and the whispered promise make
+# it specific, and telling her the blanket won is the sting.
+# The line is 123 characters, under the 140 cap, single line.
 # Drafting notes (kept so the revision trail is visible):
 # Draft 1: 'Wake up! You have snoozed five times, get out of bed!' (generic shouting)
 # Draft 2: 'That is five snoozes, last night you promised to get up at six.' (promise appears)
